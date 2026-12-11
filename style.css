@@ -1,0 +1,189 @@
+* {
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #000000;
+   
+   
+}
+
+.hero{
+    min-height: 540px;
+    padding: 100px 32px;
+    padding-left: max(32px, calc((100% - 1100px)/2));
+    display: flex;
+    align-items: center;
+    background:
+    linear-gradient(90deg, #131d2e 35%,rgba(0, 0, 0, 0.1)),
+    url("computer-microchip-technology-with-interconnected-network-lines-free-photo.jpg") right top  /100% auto no-repeat;
+    
+}
+.hero-content{
+    max-width: 430px;
+}
+
+h1{
+    margin: 0 0 15px;
+    font-size: clamp(50px, 8vw, 68px);
+    line-height: .94;
+    color: #94aa06;
+   
+}
+
+
+h3{
+    font-size: 20px;
+    color: rgb(2, 2, 2);
+   
+}
+
+.hero p{
+    max-width: 360px;
+    line-height: 1.9;
+    color: #ffffff;
+    
+}
+
+.titulo{
+    color: #ffffff;
+    font-size: 25px;
+   margin-top: 35px;
+}
+
+.button{
+    display: inline-block;
+    margin-top: 14px;
+    padding: 20px 30px;
+    border-radius: 25px;
+    background: #94aa06;
+    color: #070707;
+    text-decoration: none;
+     font-weight: bold;
+}
+
+.main{
+  padding: 50px 32px;
+  background: linear-gradient(145deg, #131d2e, #131d2e);
+    
+
+}
+
+.features, .cards{
+    display: grid;
+    gap: 17px;
+   
+
+}
+
+.features{
+    grid-template-columns: repeat(4, 1fr);
+    max-width: 1100px;
+    max-width: 0 auto;
+    padding: 25px;
+    border-radius: 25px;
+    background: #94aa06;
+    color: #070707;
+    text-align: center;
+   
+     border: 2px solid white;
+}
+
+.feature-icon{
+    font-size: 25px;
+}
+
+
+
+.feature p,
+.card p{
+    font-size: 14px;
+    line-height: 1.4;
+    color: #030303;
+}
+
+h2{
+    margin: 65px 0 25px;
+    text-align: center;
+}
+
+.cards{
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 1100px;
+    margin: 0 auto;
+    
+    
+    
+}
+
+.card{
+    min-height: 220px;
+    padding:27px;
+    border-radius: 22px;
+    background: #ffff;
+    text-align: center;
+     box-shadow: 0 5px 5px   rgba(8, 8, 8, 0.2);
+    
+
+}
+
+
+.card.green{
+   
+    background: #94aa06;
+    color: #000000
+}
+
+.card.sand{
+    background: #ffffff;
+    color: #050505;
+}
+.card.sand p{
+    color:#020202;
+}
+
+.card-icon{
+    font-size: 40px;
+}
+
+.card2{
+    background: #94aa06;
+    border-radius: 22px;
+     text-align: center;
+     box-shadow: 0 5px 5px   rgba(8, 8, 8, 0.2);
+    
+}
+
+footer{
+    padding: 35px 0 5px;
+    text-align: center;
+}
+
+
+@media(max-width:700px){
+.hero {
+    min-height: 600px;
+    padding: 60px 32px;
+    align-items:  end;
+    background: 
+   linear-gradient(0deg, #075747 10%, rgba(7, 75, 61, .1)),
+      url("computer-microchip-technology-with-interconnected-network-lines-free-photo.jpg") 65% top / auto 100% no-repeat;
+ }
+}
+
+ .features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+
+@media (max-width: 420px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
