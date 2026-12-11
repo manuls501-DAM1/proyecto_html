@@ -175,6 +175,18 @@ footer{
  }
 }
 
+.cards {
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card2:hover{
+    transform: translateY(-8px);
+}
+
  .features {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -189,3 +201,5 @@ footer{
     grid-template-columns: 1fr;
   }
 }
+
+
